@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <!-- 背景 -->
+  <rect width="256" height="256" rx="48" fill="#1e1e1e"/>
+  
+  <!-- 左侧三条条形框（代表代码） -->
+  <rect x="16" y="72" width="100" height="24" rx="4" fill="#61dafb"/>
+  <rect x="16" y="112" width="100" height="24" rx="4" fill="#61dafb"/>
+  <rect x="16" y="152" width="100" height="24" rx="4" fill="#61dafb"/>
+  
+  <!-- 右侧 AI 图表（圆形带 AI 字样） -->
+  <circle cx="200" cy="128" r="50" fill="#9c27b0"/>
+  <text x="200" y="145" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="white" text-anchor="middle">AI</text>
+
+  <!-- 中间箭头 -->
+  <path d="M 128 90 L 168 128 L 128 166" stroke="#4caf50" stroke-width="16" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  
+</svg>

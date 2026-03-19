@@ -1,0 +1,49 @@
+{
+  "name": "copy-selection-for-ai",
+  "displayName": "Copy Selection for AI",
+  "description": "右键复制选中代码的文件路径和行号范围到剪切板，方便粘贴到 AI 终端",
+  "version": "0.0.1",
+  "publisher": "your-publisher-id",
+  "icon": "resources/icon.svg",
+  "engines": {
+    "vscode": "^1.74.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "copySelectionForAI.copyCode",
+        "title": "复制代码到 AI 剪切板"
+      }
+    ],
+    "menus": {
+      "editor/context": [
+        {
+          "when": "editorHasSelection",
+          "command": "copySelectionForAI.copyCode",
+          "group": "navigation@1.5"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "pretest": "npm run compile && npm run lint",
+    "lint": "eslint src --ext ts",
+    "test": "node ./out/test/runTest.js"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.74.0",
+    "@types/node": "18.x",
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "eslint": "^8.0.0",
+    "typescript": "^5.0.0"
+  }
+}
