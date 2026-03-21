@@ -1,6 +1,7 @@
 .vscode/**
 .vscode-test/**
 src/**
+.venv/**
 .eslintrc.json
 .gitignore
 tsconfig.json

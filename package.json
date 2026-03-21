@@ -2,9 +2,13 @@
   "name": "copy-selection-for-ai",
   "displayName": "Copy Selection for AI",
   "description": "右键复制选中代码的文件路径和行号范围到剪切板，方便粘贴到 AI 终端",
-  "version": "0.0.1",
-  "publisher": "your-publisher-id",
-  "icon": "resources/icon.svg",
+  "version": "0.0.2",
+  "publisher": "jypjypjypjyp",
+  "icon": "resources/icon-256x256.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jypjypjypjyp/copy-selection-for-ai.git"
+  },
   "engines": {
     "vscode": "^1.74.0"
   },
@@ -17,7 +21,11 @@
     "commands": [
       {
         "command": "copySelectionForAI.copyCode",
-        "title": "复制代码到 AI 剪切板"
+        "title": "复制代码位置给 AI"
+      },
+      {
+        "command": "copySelectionForAI.copyFilePath",
+        "title": "复制文件路径给 AI"
       }
     ],
     "menus": {
@@ -26,6 +34,17 @@
           "when": "editorHasSelection",
           "command": "copySelectionForAI.copyCode",
           "group": "navigation@1.5"
+        },
+        {
+          "when": "!editorHasSelection",
+          "command": "copySelectionForAI.copyFilePath",
+          "group": "navigation@1.6"
+        }
+      ],
+      "explorer/context": [
+        {
+          "command": "copySelectionForAI.copyFilePath",
+          "group": "navigation@1.6"
         }
       ]
     }
