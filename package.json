@@ -26,6 +26,10 @@
       {
         "command": "copySelectionForAI.copyFilePath",
         "title": "复制文件路径给 AI"
+      },
+      {
+        "command": "copySelectionForAI.copyAbsolutePath",
+        "title": "复制绝对路径给 AI"
       }
     ],
     "menus": {
@@ -36,15 +40,29 @@
           "group": "navigation@1.5"
         },
         {
+          "when": "editorHasSelection",
+          "command": "copySelectionForAI.copyAbsolutePath",
+          "group": "navigation@1.6"
+        },
+        {
           "when": "!editorHasSelection",
           "command": "copySelectionForAI.copyFilePath",
-          "group": "navigation@1.6"
+          "group": "navigation@1.7"
+        },
+        {
+          "when": "!editorHasSelection",
+          "command": "copySelectionForAI.copyAbsolutePath",
+          "group": "navigation@1.8"
         }
       ],
       "explorer/context": [
         {
           "command": "copySelectionForAI.copyFilePath",
           "group": "navigation@1.6"
+        },
+        {
+          "command": "copySelectionForAI.copyAbsolutePath",
+          "group": "navigation@1.7"
         }
       ]
     }
